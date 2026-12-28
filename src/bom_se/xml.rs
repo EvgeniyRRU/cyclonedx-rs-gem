@@ -22,7 +22,7 @@ pub(super) fn serialize(gems: &Vec<Gemspec>) -> anyhow::Result<String> {
 //
 fn build_xml(gems: &Vec<Gemspec>, serial_number: &str) -> anyhow::Result<String> {
     let mut buffer = Vec::new();
-    let mut writer = Writer::new_with_indent(&mut buffer, b' ', 2);
+    let mut writer = Writer::new_with_indent(&mut buffer, ' ', 2);
 
     let pi = r#"xml version="1.0" encoding="utf-8""#;
 
